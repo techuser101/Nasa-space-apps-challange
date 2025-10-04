@@ -1,0 +1,23 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: [
+    "./index.html",
+    "./src/**/*.{js,ts,jsx,tsx}",
+  ],
+  theme: {
+    extend: {
+      colors: {
+        nasa: {
+          blue: '#0B3D91',
+          red: '#FC3D21',
+          gray: '#8C8C8C'
+        }
+      },
+      fontFamily: {
+        'nasa': ['Arial', 'sans-serif']
+      }
+    },
+  },
+  plugins: [],
+}
+
